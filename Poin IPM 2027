@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Portal Poin IPM – SMP Al Qolam Gemolong</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f2f7fb;--card:#fff;--tx:#14263a;--mu:#5a6c80;--bl:#1e5aa8;--ye:#f5b800;--gr:#2e9e5b;--rd:#d64545;--bd:#dce6ef;--hd:linear-gradient(120deg,#1e5aa8,#2e9e5b);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1722;--card:#15263a;--tx:#e8f0f8;--mu:#93a6ba;--bl:#5b9be0;--bd:#26405c;--hd:linear-gradient(120deg,#17467f,#23774a)}}
+:root[data-theme="dark"]{--bg:#0d1722;--card:#15263a;--tx:#e8f0f8;--mu:#93a6ba;--bl:#5b9be0;--bd:#26405c;--hd:linear-gradient(120deg,#17467f,#23774a)}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:var(--hd);color:#fff;padding:20px 16px 0;border-bottom:5px solid var(--ye)}
+header h1{margin:0;font-size:20px}header p{margin:2px 0 14px;opacity:.9;font-size:13px}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav button{border:0;background:rgba(255,255,255,.15);color:#fff;padding:9px 14px;border-radius:10px 10px 0 0;font:inherit;font-weight:600;cursor:pointer}
+nav button.on{background:var(--bg);color:var(--bl)}
+main{max-width:900px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px;margin-bottom:14px}
+h2{margin:0 0 10px;font-size:17px;color:var(--bl)}h3{margin:14px 0 6px;font-size:15px}
+select,input,textarea,button.b{font:inherit;padding:9px 11px;border-radius:9px;border:1px solid var(--bd);background:var(--card);color:var(--tx);width:100%;margin-bottom:8px}
+button.b{background:var(--gr);color:#fff;border:0;font-weight:700;cursor:pointer;width:auto}
+button.b.y{background:var(--ye);color:#222}button.x{background:none;border:0;color:var(--rd);cursor:pointer;font-size:13px}
+.big{font-size:54px;font-weight:800;line-height:1}
+.bar{height:14px;background:var(--bd);border-radius:8px;overflow:hidden;margin:10px 0 4px}
+.bar i{display:block;height:100%;border-radius:8px}
+.pill{display:inline-block;padding:3px 10px;border-radius:20px;font-size:12px;font-weight:700;color:#fff}
+.g{background:var(--gr)}.y{background:var(--ye);color:#222}.o{background:#e9812b}.r{background:var(--rd)}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:8px;border-bottom:1px solid var(--bd);text-align:left;vertical-align:top}th{color:var(--mu);font-size:12px;text-transform:uppercase}
+.row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1;min-width:150px}
+.mu{color:var(--mu);font-size:13px}.hide{display:none}
+
+.pw{position:relative;margin-bottom:8px}.pw input{margin:0;padding-right:46px}
+.eye{position:absolute;right:4px;top:50%;transform:translateY(-50%);border:0;background:none;cursor:pointer;padding:7px 9px;line-height:0;color:var(--mu)}
+.eye:hover{color:var(--bl)}
+</style>
+</head>
+<body>
+<header>
+<h1>Portal Poin Pengurus IPM</h1>
+<p>PR IPM SMP Al Qolam Muhammadiyah Gemolong · Periode 2026–2027</p>
+<nav id="nav"></nav>
+</header>
+<main id="app"></main>
+<script id="data" type="application/json">{"v":1797334374178,"kb":[["I. Akhlak & Karakter (Religiusitas)",[["Tidak salat fardu berjamaah di sekolah (tanpa halangan)",5,"Teguran Lisan"],["Mengganggu teman salat",10,"Teguran Lisan"],["Berbuat tidak adil sama teman",10,"Teguran Lisan"],["Berkata kasar, kotor, atau menghina",10,"Teguran Lisan"],["Perundungan (bullying) fisik atau verbal",50,"Pemanggilan Khusus"],["Berbohong kepada guru atau sesama pimpinan",10,"Pemanggilan Khusus"],["Tidak mengikuti rapat tanpa alasan syar'i",10,"Teguran Lisan"],["Tidak sopan/melawan instruksi guru atau Pembina",30,"Pemanggilan Khusus"],["Merokok/vape di dalam maupun luar sekolah",100,"Pemecatan"],["Terlibat perjudian dalam bentuk apa pun",100,"Pemecatan"],["Berduaan dengan lawan jenis non-mahram di tempat sepi tanpa kepentingan jelas",50,"Teguran Tertulis"]]],["II. Atribut & Kerapian (Identitas)",[["Tidak memakai seragam sesuai jadwal",5,"Teguran Lisan"],["Baju dikeluarkan (putra) atau tidak rapi",5,"Teguran Lisan"],["Tidak memakai ikat pinggang standar",5,"Teguran Lisan"],["Kaos kaki tidak sesuai ketentuan warna",5,"Teguran Lisan"],["Tidak menggunakan ID Card",10,"Teguran Lisan"],["Tidak absensi ID Card",5,"Teguran Lisan"],["Sepatu tidak dominan hitam (kecuali olahraga)",5,"Teguran Lisan"],["Rambut gondrong/tidak rapi (putra)",5,"Teguran Lisan"],["Perhiasan/make-up berlebihan (putri)",5,"Teguran Lisan"],["Atribut IPM (jas/rompi) kotor atau tidak disetrika",5,"Teguran Lisan"],["Masuk ruang IPM tanpa melepas alas kaki",5,"Teguran Lisan"],["Menghilangkan KTA atau pin IPM (+ mengganti)",20,"Teguran Lisan"],["Meminjamkan atribut organisasi ke non-anggota",20,"Pemanggilan Khusus"],["Mencoret-coret seragam/atribut organisasi",20,"Pemanggilan Khusus"],["Atribut organisasi dipakai untuk kegiatan tidak semestinya",25,"Pemanggilan Khusus"]]],["III. Kedisiplinan & Organisasi",[["Terlambat datang ke sekolah",5,"Pemanggilan Khusus"],["Terlambat rapat pimpinan tanpa izin",5,"Pemanggilan Khusus"],["Tidak hadir rapat tanpa keterangan",5,"Pemanggilan Khusus"],["Meninggalkan rapat sebelum selesai tanpa izin",5,"Teguran Lisan"],["Tidak mengerjakan tugas departemen",5,"Pemanggilan Khusus"],["Mengabaikan instruksi/amanat Ketua Umum",5,"Pemanggilan Khusus"],["Tidak menjaga kebersihan ruang sekretariat",5,"Teguran Lisan"],["Menghilangkan aset/inventaris organisasi (+ ganti rugi)",30,"Pemanggilan Khusus"],["Terlambat menyerahkan LPJ kegiatan",5,"Pemanggilan Khusus"],["Membuat forum di dalam forum saat rapat",5,"Teguran Lisan"],["Tidak merespons koordinasi WhatsApp > 24 jam",5,"Pemanggilan Khusus"],["Menyebarkan rahasia internal ke pihak luar",50,"Pemanggilan Khusus"],["Memakai stempel organisasi tanpa prosedur",30,"Pemanggilan Khusus"]]]],"users":[{"u":"ketuaumum","s":"IezpThoxoGcuHa/kJ3ZBxQ==","i":"8zdcANBRdlJ8wq7K","c":"uPWsFAMANW6tk5cTzDgfLJcXFb+Z480x1PO9obrXcDunC0+WfL31BzY8dteva90ORcs/bphONKq9uhI4s1X8IknHduWfar7slcz6SQjaoi2ew7VN5T1SF7r2T5t9Q2chS5gj9BiO/cwTiUGoGKhGaVX7mhifUTUTcfbDoo0iGHzHLr53jJ6TnZnRqRcK/SU+Hos3VqMmh9D9A58PjV2Empw6An1HHny3HoFUyP2WRGW32a8="},{"u":"sekretarisumum","s":"nkDuxjf7SOP2l+vwqclkZA==","i":"20tebLArWq9awCT+","c":"bQHNcXqNky4Xi+MbeTIJvx4zDUl8FFwBQfOxVQQByAvrB0CKGTCVDJZAKvu7cjSBuP/e9kl/nqLKTtBWBKi6k/D0cTQLnfpcAJrxB6wJgViyS1uTupILcJxYmKvPlERT3iUjrjQzjVRco3uTn9poOpqpN2R3J5etNz93ZtszNOEmFBj7fVUV37hfb6yiuhq1qrr+nkDglTLy8rCUycC5elq5UZ/dx2AXqPTLuB1w9IT6ZKDxyKjLfQ=="}]}</script>
+<script>
+const KAT=[
+["I. Akhlak & Karakter (Religiusitas)",[
+["Tidak salat fardu berjamaah di sekolah (tanpa halangan)",5,"Teguran Lisan"],
+["Mengganggu teman salat",10,"Teguran Lisan"],
+["Berbuat tidak adil sama teman",10,"Teguran Lisan"],
+["Berkata kasar, kotor, atau menghina",10,"Teguran Lisan"],
+["Perundungan (bullying) fisik atau verbal",50,"Pemanggilan Khusus"],
+["Berbohong kepada guru atau sesama pimpinan",10,"Pemanggilan Khusus"],
+["Tidak mengikuti rapat tanpa alasan syar'i",10,"Teguran Lisan"],
+["Tidak sopan/melawan instruksi guru atau Pembina",30,"Pemanggilan Khusus"],
+["Merokok/vape di dalam maupun luar sekolah",100,"Pemecatan"],
+["Terlibat perjudian dalam bentuk apa pun",100,"Pemecatan"],
+["Berduaan dengan lawan jenis non-mahram di tempat sepi tanpa kepentingan jelas",50,"Teguran Tertulis"]]],
+["II. Atribut & Kerapian (Identitas)",[
+["Tidak memakai seragam sesuai jadwal",5,"Teguran Lisan"],
+["Baju dikeluarkan (putra) atau tidak rapi",5,"Teguran Lisan"],
+["Tidak memakai ikat pinggang standar",5,"Teguran Lisan"],
+["Kaos kaki tidak sesuai ketentuan warna",5,"Teguran Lisan"],
+["Tidak menggunakan ID Card",10,"Teguran Lisan"],
+["Tidak absensi ID Card",5,"Teguran Lisan"],
+["Sepatu tidak dominan hitam (kecuali olahraga)",5,"Teguran Lisan"],
+["Rambut gondrong/tidak rapi (putra)",5,"Teguran Lisan"],
+["Perhiasan/make-up berlebihan (putri)",5,"Teguran Lisan"],
+["Atribut IPM (jas/rompi) kotor atau tidak disetrika",5,"Teguran Lisan"],
+["Masuk ruang IPM tanpa melepas alas kaki",5,"Teguran Lisan"],
+["Menghilangkan KTA atau pin IPM (+ mengganti)",20,"Teguran Lisan"],
+["Meminjamkan atribut organisasi ke non-anggota",20,"Pemanggilan Khusus"],
+["Mencoret-coret seragam/atribut organisasi",20,"Pemanggilan Khusus"],
+["Atribut organisasi dipakai untuk kegiatan tidak semestinya",25,"Pemanggilan Khusus"]]],
+["III. Kedisiplinan & Organisasi",[
+["Terlambat datang ke sekolah",5,"Pemanggilan Khusus"],
+["Terlambat rapat pimpinan tanpa izin",5,"Pemanggilan Khusus"],
+["Tidak hadir rapat tanpa keterangan",5,"Pemanggilan Khusus"],
+["Meninggalkan rapat sebelum selesai tanpa izin",5,"Teguran Lisan"],
+["Tidak mengerjakan tugas departemen",5,"Pemanggilan Khusus"],
+["Mengabaikan instruksi/amanat Ketua Umum",5,"Pemanggilan Khusus"],
+["Tidak menjaga kebersihan ruang sekretariat",5,"Teguran Lisan"],
+["Menghilangkan aset/inventaris organisasi (+ ganti rugi)",30,"Pemanggilan Khusus"],
+["Terlambat menyerahkan LPJ kegiatan",5,"Pemanggilan Khusus"],
+["Membuat forum di dalam forum saat rapat",5,"Teguran Lisan"],
+["Tidak merespons koordinasi WhatsApp > 24 jam",5,"Pemanggilan Khusus"],
+["Menyebarkan rahasia internal ke pihak luar",50,"Pemanggilan Khusus"],
+["Memakai stempel organisasi tanpa prosedur",30,"Pemanggilan Khusus"]]]];
+const ALL=[];KAT.forEach((k,i)=>k[1].forEach(v=>ALL.push({k:k[0],n:v[0],p:v[1],s:v[2]})));
+const TH=[[100,"Pemberhentian tidak hormat dari struktur pimpinan IPM","r"],[80,"SP2, pemanggilan orang tua, skorsing dari kepengurusan","r"],[70,"SP1, dipanggil Pembina IPM, hak suara rapat dicabut sementara","o"],[50,"Pembinaan khusus: artikel/resume buku, bersih tempat ibadah, ikut kajian","y"],[20,"Teguran lisan dari pimpinan/Pembina","y"],[0,"Aman, pertahankan kedisiplinan","g"]];
+const lvl=p=>TH.find(t=>p>=t[0]);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+const EYE='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>';
+const EYE_OFF='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>';
+const pwf=a=>`<div class="pw"><input type="password" ${a}><button type="button" class="eye" title="Lihat/sembunyikan password" aria-label="Lihat atau sembunyikan password">${EYE}</button></div>`;
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest(".eye");if(!b)return;const i=b.parentNode.querySelector("input");if(!i)return;const show=i.type==="password";i.type=show?"text":"password";b.innerHTML=show?EYE_OFF:EYE});
+const ls=k=>{try{return localStorage.getItem(k)||""}catch(e){return ""}};
+const $=i=>document.getElementById(i);
+const D=JSON.parse($("data").textContent);
+if(D.kb){KAT.length=0;D.kb.forEach(k=>KAT.push(k))}
+let ME=null,tab="p",busy=false,err="",lu="";
+const enc=new TextEncoder(),dc=new TextDecoder();
+const ub=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function unlock(u,p){
+ if(!(window.crypto&&crypto.subtle))throw new Error("nocrypto");
+ const e=(D.users||[]).find(x=>x.u===u.trim().toLowerCase());if(!e)throw new Error("bad");
+ const km=await crypto.subtle.importKey("raw",enc.encode(p),"PBKDF2",false,["deriveKey"]);
+ const k=await crypto.subtle.deriveKey({name:"PBKDF2",salt:ub(e.s),iterations:100000,hash:"SHA-256"},km,{name:"AES-GCM",length:256},false,["decrypt"]);
+ const pt=await crypto.subtle.decrypt({name:"AES-GCM",iv:ub(e.i)},k,ub(e.c));
+ return JSON.parse(dc.decode(pt));
+}
+function nav(){const n=$("nav");if(!ME){n.innerHTML="";return}
+ const t=[["p","Poin Saya"],["k","Kebijakan"],["x","Keluar"]];
+ n.innerHTML=t.map(x=>`<button data-t="${x[0]}" class="${tab===x[0]?"on":""}">${x[1]}</button>`).join("");
+ n.querySelectorAll("button").forEach(b=>b.onclick=()=>{if(b.dataset.t==="x"){ME=null;err="";tab="p"}else tab=b.dataset.t;render()});}
+function loginView(){return `<div class="card" style="max-width:420px;margin:24px auto"><h2>🔐 Masuk Pengurus</h2><input id="u" placeholder="Username" autocapitalize="off" autocomplete="username" value="${esc(lu)}">${pwf('id="pw" placeholder="Password" autocomplete="current-password"')}<button class="b" id="go" ${busy?"disabled":""}>${busy?"Memeriksa…":"Masuk"}</button><p class="mu" style="color:var(--rd)">${esc(err)}</p><p class="mu">Username dan password dibagikan oleh admin/Pembina IPM. Poin pelanggaran bersifat pribadi dan hanya terbuka dengan password Anda.</p></div>`}
+function pengurus(){const m=ME,p=m.p,L=lvl(p),my=[...m.viols].sort((a,b)=>b.tgl.localeCompare(a.tgl));
+ const col=p>=80?"var(--rd)":p>=50?"#e9812b":p>=20?"var(--ye)":"var(--gr)";
+ return `<div class="card"><div class="mu">${esc(m.nama)}${m.jab?" · "+esc(m.jab):""}</div><div class="big" style="color:${col}">${p}<span class="mu" style="font-size:18px"> / 100 poin</span></div>
+ <div class="bar"><i style="width:${Math.min(100,p)}%;background:${col}"></i></div><div class="mu">Batas pemberhentian: 100 poin · Sisa: ${Math.max(0,100-p)}</div>
+ <p><span class="pill ${L[2]}">Status</span> ${esc(L[1])}</p><p class="mu">Data per ${D.v?new Date(D.v).toLocaleString("id-ID"):"-"}</p></div>
+ <div class="card"><h2>Riwayat Pelanggaran</h2>${my.length?`<div class="tw"><table><tr><th>Tanggal</th><th>Pelanggaran</th><th>Poin</th><th>Tindakan</th></tr>${my.map(v=>`<tr><td>${esc(v.tgl)}</td><td>${esc(v.n)}${v.cat?`<div class="mu">${esc(v.cat)}</div>`:""}</td><td><b>${v.p}</b></td><td>${esc(v.s)}</td></tr>`).join("")}</table></div>`:`<p class="mu">Belum ada pelanggaran. Pertahankan! 🎉</p>`}</div>`}
+function kebijakan(){
+ let h=KAT.map(k=>`<div class="card"><h2>Kategori ${esc(k[0])}</h2><div class="tw"><table><tr><th>Pelanggaran</th><th>Poin</th><th>Sanksi</th></tr>${k[1].map(v=>`<tr><td>${esc(v[0])}</td><td><b>${v[1]}</b></td><td>${esc(v[2])}</td></tr>`).join("")}</table></div></div>`).join("");
+ return h+`<div class="card"><h2>Sanksi Akumulatif</h2><table>${TH.slice(0,5).reverse().map(t=>`<tr><td><span class="pill ${t[2]}">${t[0]} poin</span></td><td>${esc(t[1])}</td></tr>`).join("")}</table></div>`}
+function render(){nav();const a=$("app");
+ if(!ME){a.innerHTML=loginView();
+  const go=async()=>{const u=$("u").value,p=$("pw").value;lu=u;if(!u||!p)return;busy=true;err="";render();
+   try{ME=await unlock(u,p);tab="p"}catch(e){err=e.message==="nocrypto"?"Browser ini tidak mendukung fitur keamanan. Buka lewat Chrome/Edge terbaru atau alamat https.":"Username atau password salah."}
+   busy=false;render()};
+  $("go").onclick=go;$("pw").onkeydown=e=>{if(e.key==="Enter")go()};return}
+ a.innerHTML=tab==="k"?kebijakan():pengurus();}
+render();
+</script>
+</body>
+</html>
+
+[build]
+  publish = "."
+
+/*
+  Cache-Control: no-cache
